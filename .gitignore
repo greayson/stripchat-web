@@ -14,14 +14,16 @@ target/
 .sts4-cache
 
 ### IntelliJ IDEA ###
-.idea
+.idea/
 *.iws
 *.iml
 *.ipr
+/
+
 
 ### NetBeans ###
-./node_modules
-./node_modules/
+node_modules
+node_modules/
 /nbproject/private/
 /nbbuild/
 /dist/
